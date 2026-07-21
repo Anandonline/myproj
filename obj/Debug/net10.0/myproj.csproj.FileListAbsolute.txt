@@ -1,0 +1,14 @@
+D:\myproj\bin\Debug\net10.0\myproj.exe
+D:\myproj\bin\Debug\net10.0\myproj.deps.json
+D:\myproj\bin\Debug\net10.0\myproj.runtimeconfig.json
+D:\myproj\bin\Debug\net10.0\myproj.dll
+D:\myproj\bin\Debug\net10.0\myproj.pdb
+D:\myproj\obj\Debug\net10.0\myproj.GeneratedMSBuildEditorConfig.editorconfig
+D:\myproj\obj\Debug\net10.0\myproj.AssemblyInfoInputs.cache
+D:\myproj\obj\Debug\net10.0\myproj.AssemblyInfo.cs
+D:\myproj\obj\Debug\net10.0\myproj.csproj.CoreCompileInputs.cache
+D:\myproj\obj\Debug\net10.0\myproj.dll
+D:\myproj\obj\Debug\net10.0\refint\myproj.dll
+D:\myproj\obj\Debug\net10.0\myproj.pdb
+D:\myproj\obj\Debug\net10.0\myproj.genruntimeconfig.cache
+D:\myproj\obj\Debug\net10.0\ref\myproj.dll
